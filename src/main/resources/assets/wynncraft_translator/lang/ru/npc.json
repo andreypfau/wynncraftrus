@@ -1,0 +1,163 @@
+{
+  "_comment": "Переводы типов/профессий NPC и их описаний (label над головой)",
+  "_format": "Английское название -> Русский перевод",
+  "_note": "Имена собственные NPC (Aledar, Tasim и т.д.) НЕ переводятся",
+  "_note2": "В Wynncraft 2.1 NPC метки имеют формат: Иконка + Имя + Описание",
+  
+  "services": {
+    "_comment": "Сервисные NPC (торговцы, мастера и т.д.)",
+    
+    "Blacksmith": "Кузнец",
+    "Armour Merchant": "Торговец доспехами",
+    "Weapon Merchant": "Торговец оружием",
+    "Scroll Merchant": "Торговец свитками",
+    "Potion Merchant": "Торговец зельями",
+    "Powder Merchant": "Торговец порошками",
+    "Tool Merchant": "Торговец инструментами",
+    "Dungeon Merchant": "Торговец подземелий",
+    "Dungeon Scroll Merchant": "Торговец свитками подземелий",
+    "Emerald Merchant": "Торговец изумрудами",
+    "Liquid Merchant": "Торговец жидкостями",
+    
+    "Item Identifier": "Идентификатор предметов",
+    "Powder Master": "Мастер порошков",
+    "Trade Market": "Торговая площадка",
+    
+    "Bank": "Банк",
+    "Banker": "Банкир",
+    
+    "Party Finder": "Поиск группы",
+    "Fast Travel": "Быстрое перемещение",
+    "Seaskipper": "Морской капитан",
+    "V.S.S. Seaskipper": "Морской капитан",
+    "Housing Balloon": "Воздушный шар",
+    
+    "Booth Shop": "Торговая лавка",
+    "Lootrun Master": "Мастер Лутрана"
+  },
+  
+  "descriptions": {
+    "_comment": "Описания NPC (вторая строка под именем)",
+    
+    "NPC": "НПС",
+    "Sell and repair items": "Продажа и ремонт предметов",
+    "Buy and sell armour": "Покупка и продажа доспехов",
+    "Buy and sell weapons": "Покупка и продажа оружия",
+    "Buy and sell scrolls": "Покупка и продажа свитков",
+    "Buy and sell potions": "Покупка и продажа зелий",
+    "Buy and sell powders": "Покупка и продажа порошков",
+    "Buy and sell tools": "Покупка и продажа инструментов",
+    "Buy dungeon items": "Покупка предметов подземелий",
+    "Buy dungeon scrolls": "Покупка свитков подземелий",
+    "Exchange emeralds": "Обмен изумрудов",
+    "Buy crafting liquids": "Покупка жидкостей для крафта",
+    
+    "Identify items": "Идентификация предметов",
+    "Apply powders to items": "Применение порошков к предметам",
+    "Trade with players": "Торговля с игроками",
+    
+    "Store your items": "Хранение предметов",
+    "Store your emeralds": "Хранение изумрудов",
+    "Access your bank": "Доступ к банку",
+    
+    "Find a party": "Найти группу",
+    "Travel to locations": "Путешествие по локациям",
+    "Right-click to Sail": "ПКМ чтобы отплыть",
+    "Click to go to your housing plot": "Нажмите чтобы перейти к дому",
+    
+    "Start a Lootrun": "Начать Лутран",
+    "View booth shops": "Просмотр торговых лавок",
+    "Set up booth": "Установить лавку",
+    
+    "Buy armour": "Купить доспехи",
+    "Buy weapons": "Купить оружие",
+    "Buy accessories": "Купить аксессуары",
+    "Buy consumables": "Купить расходники",
+    "Buy ingredients": "Купить ингредиенты",
+    
+    "Repair items": "Ремонт предметов",
+    "Upgrade items": "Улучшение предметов",
+    "Reroll items": "Перебросить предметы",
+    
+    "Join a guild": "Вступить в гильдию",
+    "Guild management": "Управление гильдией",
+    "Guild bank": "Банк гильдии",
+    
+    "Quest NPC": "Квестовый NPC",
+    "Talk to start quest": "Поговорите чтобы начать квест",
+    "Talk to continue quest": "Поговорите чтобы продолжить квест"
+  },
+  
+  "professions": {
+    "_comment": "Профессиональные станции",
+    
+    "Alchemism Station": "Станция алхимии",
+    "Armouring Station": "Станция бронника",
+    "Cooking Station": "Кулинарная станция",
+    "Jeweling Station": "Ювелирная станция",
+    "Scribing Station": "Станция писца",
+    "Tailoring Station": "Швейная станция",
+    "Weaponsmithing Station": "Станция оружейника",
+    "Woodworking Station": "Станция плотника",
+    
+    "Farming Merchant": "Торговец фермерства",
+    "Fishing Merchant": "Торговец рыболовства",
+    "Mining Merchant": "Торговец горного дела",
+    "Woodcutting Merchant": "Торговец лесорубства"
+  },
+  
+  "quest_npcs": {
+    "_comment": "Квестовые NPC (роли, не имена)",
+    
+    "Quest NPC": "Квестовый NPC",
+    "Quest Giver": "Выдающий квест",
+    "Recruiter": "Вербовщик",
+    "Guard": "Стражник",
+    "Soldier": "Солдат",
+    "Captain": "Капитан",
+    "King": "Король",
+    "Queen": "Королева",
+    "Prince": "Принц",
+    "Princess": "Принцесса",
+    "Villager": "Житель",
+    "Merchant": "Торговец",
+    "Innkeeper": "Трактирщик",
+    "Bartender": "Бармен",
+    "Chef": "Повар",
+    "Farmer": "Фермер",
+    "Fisherman": "Рыбак",
+    "Miner": "Шахтёр",
+    "Woodcutter": "Лесоруб",
+    "Hunter": "Охотник",
+    "Blacksmith": "Кузнец",
+    "Wizard": "Волшебник",
+    "Mage": "Маг",
+    "Priest": "Жрец",
+    "Monk": "Монах",
+    "Scholar": "Учёный",
+    "Librarian": "Библиотекарь",
+    "Elder": "Старейшина",
+    "Chief": "Вождь",
+    "Mayor": "Мэр"
+  },
+  
+  "combat_classes": {
+    "_comment": "Боевые классы (если отображаются)",
+    
+    "Warrior": "Воин",
+    "Mage": "Маг",
+    "Assassin": "Убийца",
+    "Archer": "Лучник",
+    "Shaman": "Шаман"
+  },
+  
+  "special": {
+    "_comment": "Особые NPC",
+    
+    "Event NPC": "NPC события",
+    "Festival NPC": "NPC фестиваля",
+    "Crate Merchant": "Торговец ящиками",
+    "Cosmetic Merchant": "Торговец косметикой",
+    "Pet Merchant": "Торговец питомцами"
+  }
+}

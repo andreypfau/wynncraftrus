@@ -1,0 +1,45 @@
+{
+  "_comment": "Настройка позиции иконок над головой игрока. ascent = вертикальное смещение (должен быть МЕНЬШЕ height иначе тег перевернётся), height = высота/масштаб иконки",
+  "providers": [
+    {
+      "_name": "nametag_logo",
+      "type": "bitmap",
+      "file": "wynncraft_translator:font/nametag_logo.png",
+      "ascent": 4,
+      "height": 8,
+      "chars": ["\uE100"]
+    },
+    {
+      "_name": "tag_developer",
+      "type": "bitmap",
+      "file": "wynncraft_translator:font/tag_developer.png",
+      "ascent": 4,
+      "height": 8,
+      "chars": ["\uE101"]
+    },
+    {
+      "_name": "tag_translator",
+      "type": "bitmap",
+      "file": "wynncraft_translator:font/tag_translator.png",
+      "ascent": 4,
+      "height": 8,
+      "chars": ["\uE102"]
+    },
+    {
+      "_name": "tag_vip",
+      "type": "bitmap",
+      "file": "wynncraft_translator:font/tag_vip.png",
+      "ascent": 4,
+      "height": 8,
+      "chars": ["\uE103"]
+    },
+    {
+      "_name": "tag_moderator",
+      "type": "bitmap",
+      "file": "wynncraft_translator:font/tag_moderator.png",
+      "ascent": 4,
+      "height": 8,
+      "chars": ["\uE104"]
+    }
+  ]
+}

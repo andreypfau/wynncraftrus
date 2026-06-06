@@ -1,0 +1,26 @@
+{
+  "required": true,
+  "package": "com.wynncraft.translator.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "priority": 1100,
+  "client": [
+    "ChatHudMixin",
+    "ItemStackMixin",
+    "HandledScreenTooltipTranslatorMixin",
+    "ScreenMixin",
+    "InGameHudMixin",
+    "DualTooltipMixin",
+    "DrawContextMixin",
+    "ClientboundSystemChatMixin",
+    "DialogueTranslationMixin",
+    "accessor.ContainerScreenAccessor",
+    "accessor.ScreenAccessor",
+    "accessor.EntityTrackerUpdateS2CPacketAccessor",
+    "WorldRendererMixin",
+    "WynncraftWorldStateMixin"
+  ],
+  "mixins": [],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

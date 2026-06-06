@@ -1,0 +1,17 @@
+Wynncraft Translator RU
+=======================
+
+This project is a derivative work based on the "Wynncraft Translator"
+Fabric mod, originally created and distributed under the MIT License by:
+
+    Nikita Korostyliov (noname22444)
+    Modrinth: https://web.archive.org/web/20260606060950/https://modrinth.com/mod/wynntranslaterussia
+    Telegram: @noname22444
+
+Modifications in this repository (decompilation, Gradle/Mojang-mappings port,
+and removal of auto-update and Discord-linking code) by:
+
+    Andrey Pfau
+
+The original work and this derivative are licensed under the MIT License.
+See the LICENSE file for the full license text.

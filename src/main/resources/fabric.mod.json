@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "wynncraft_translator",
+  "version": "${version}",
+  "name": "Wynncraft Translator RU",
+  "description": "Переводит контент сервера Wynncraft на русский язык: диалоги NPC, квесты, подсказки предметов, дерево способностей и меню. Декомпилированный форк под маппингами Mojang с удалёнными авто-обновлением и привязкой к Discord.",
+  "authors": [
+    "Nikita Korostyliov (noname22444) — оригинальный автор мода"
+  ],
+  "contributors": [
+    "Andrey Pfau (декомпиляция, порт на Gradle/Mojang-маппинги, удаление авто-обновления и привязки Discord)"
+  ],
+  "contact": {
+    "homepage": "https://github.com/andreypfau/wynncraftrus",
+    "sources": "https://github.com/andreypfau/wynncraftrus",
+    "issues": "https://github.com/andreypfau/wynncraftrus/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/wynncraft_translator/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.wynncraft.translator.WynncraftTranslatorClient"
+    ]
+  },
+  "mixins": [
+    "wynncraft_translator.mixins.json"
+  ],
+  "accessWidener": "wynncraft_translator.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": ">=1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

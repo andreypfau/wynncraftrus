@@ -1,0 +1,12 @@
+{
+  "providers": [
+    {
+      "type": "reference",
+      "id": "minecraft:hud/dialogue/text/wynncraft/body_2"
+    },
+    {
+      "type": "reference",
+      "id": "wynncraft_translator:hud/dialogue/text/providers/body_2"
+    }
+  ]
+}

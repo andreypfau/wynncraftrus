@@ -1,0 +1,128 @@
+{
+  "_comment": "ФОРМАТ: Группировка по ID меню. Каждая кнопка имеет 'title' (название кнопки) и 'description' (описание). Поля title и description переводятся отдельно и не склеиваются.",
+  "Item Identifier": {
+    "_comment": "Идентификатор Предметов",
+    "Item Identifier":          { "title": "Идентификатор Предметов" },
+    "Inventory":                { "title": "Инвентарь" },
+    "Empty Item Slot":          { "title": "Пустой слот предмета" },
+    "Empty Augment Slot":       { "title": "Пустой слот улучшения" },
+    "You are identifying":      { "title": "Вы идентифицируете" },
+    "Cannot afford to identify":{ "title": "Недостаточно средств для идентификации" },
+    "Waiting for an item":      { "title": "Ожидание предмета" },
+    "Click to Open":            { "title": "Нажмите чтобы Открыть" },
+    "Identify":                 { "title": "Идентифицировать" },
+    "Cost":                     { "title": "Стоимость" },
+    "Back to Identifier":       { "title": "Назад к идентификатору" },
+    "Corkian Augments":         { "title": "Коркианские Улучшения" },
+    "Price:":                   { "title": "Цена: {n}" },
+    "Add items to identify": {
+      "title": "Добавить предметы",
+      "description": "Нажмите на предметы в инвентаре чтобы добавить их для идентификации"
+    },
+    "Click on an item to be identified": {
+      "title": "Нажмите на предмет",
+      "description": "Нажмите на элемент, чтобы его идентифицировать"
+    },
+    "Add an item to apply augments": {
+      "title": "Добавить предмет",
+      "description": "Добавьте предмет, чтобы применить улучшения"
+    },
+    "Click on items in your inventory to add them to be identified": {
+      "description": "Нажмите на предметы в инвентаре чтобы добавить их для идентификации"
+    },
+    "Click on an item in your inventory to be identified": {
+      "description": "Щёлкните на предмете в вашем инвентаре, чтобы его идентифицировать"
+    },
+    "Corkian augments provides augments while identifying a single item": {
+      "description": "Коркианские улучшения дают улучшения при идентификации одного предмета"
+    }
+  },
+  "Powder Master": {
+    "_comment": "Мастер Порошков",
+    "Powder Master":     { "title": "Мастер Порошков" },
+    "Currently Open":    { "title": "Сейчас открыто" },
+    "Waiting for an item":  { "title": "Ожидание предмета" },
+    "Waiting for powders":  { "title": "Ожидание порошков" },
+    "Empty Powder Slot":    { "title": "Пустой слот для порошка" },
+    "Click to Open":        { "title": "Нажмите, чтобы открыть" },
+    "Infuse Powders": {
+      "title": "Настойные порошки",
+      "description": "Впитайте порошки в предметы, содержащие гнезда для порошка"
+    },
+    "Remove Powders": {
+      "title": "Удалить порошки",
+      "description": "Удалите все порошки, ранее добавленные к предмету"
+    },
+    "Upgrade Powders": {
+      "title": "Улучшенные порошки",
+      "description": "Смешивайте порошки одного уровня, чтобы создать порошок более высокого уровня"
+    },
+    "Infuse powders into items that contains powder sockets": {
+      "description": "Впитайте порошки в предметы, содержащие гнезда для порошка"
+    },
+    "Remove all powders previously added to an item": {
+      "description": "Удалите все порошки, ранее добавленные к предмету"
+    },
+    "Merge powders of the same tier to create a higher tiered powder": {
+      "description": "Смешивайте порошки одного уровня, чтобы создать порошок более высокого уровня"
+    },
+    "Click on an item in your inventory to infuse powders into": {
+      "description": "Нажмите на предмет в вашем инвентаре, чтобы добавить в него порошки"
+    },
+    "Click on a powder to add it to be upgraded": {
+      "description": "Нажмите на порошок, чтобы добавить его для улучшения"
+    },
+    "Click on an item to remove powders from": {
+      "description": "Щелкните на элемент, чтобы удалить порошки"
+    },
+    "Click on an item in your inventory to remove powders from": {
+      "description": "Нажмите на предмет в вашем инвентаре, чтобы удалить с него порошки"
+    },
+    "Click on an powder on your inventory to add it to be upgraded": {
+      "description": "Нажмите на порошок в вашем инвентаре, чтобы добавить его для улучшения"
+    }
+  },
+  "Blacksmith": {
+    "_comment": "Кузнец",
+    "Blacksmith":         { "title": "Кузнец" },
+    "You are selling":    { "title": "Вы продаёте" },
+    "Click to confirm":   { "title": "Нажмите ЛКМ, чтобы подтвердить" },
+    "Click to switch":    { "title": "Нажмите, чтобы переключить" },
+    "Expected Price:":    { "title": "Ожидаемая цена: {n}" },
+    "Sell Items": {
+      "title": "Продать предметы",
+      "description": "Продавайте оружие, аксессуары, доспехи и многое другое!"
+    },
+    "Repair Items": {
+      "title": "Ремонтировать предметы",
+      "description": "Ремонт инструментов для сбора и сделанных предметов"
+    },
+    "Add items to sell them": {
+      "title": "Добавьте товары для продажи",
+      "description": "Нажмите на предметы в вашем инвентаре, чтобы добавить их для продажи"
+    },
+    "Click on an item to sell it": {
+      "description": "Нажмите на предмет, чтобы продать его"
+    },
+    "Click on items in your inventory to add them to be sold": {
+      "description": "Нажмите на предметы в вашем инвентаре, чтобы добавить их для продажи"
+    },
+    "Repair Gathering Tools and Crafted Items!": {
+      "description": "Ремонт инструментов для сбора и сделанных предметов"
+    },
+    "Sell weapons, accessories, armours and more!": {
+      "description": "Продавайте оружие, аксессуары, доспехи и многое другое!"
+    },
+    "You don't have any other item to repair!": {
+      "description": "У тебя нет других предметов для починки!"
+    }
+  },
+  "Trade Market": {
+    "_comment": "Торговый Рынок",
+    "Trade Market": { "title": "Торговый Рынок" }
+  },
+  "Bank": {
+    "_comment": "Банк",
+    "Bank": { "title": "Банк" }
+  }
+}

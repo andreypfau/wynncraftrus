@@ -1,0 +1,45 @@
+{
+  "_comment": "Настройка позиции иконок в чате. ascent = вертикальное смещение (больше = выше), height = высота/масштаб иконки",
+  "providers": [
+    {
+      "_name": "chat_logo",
+      "type": "bitmap",
+      "file": "wynncraft_translator:font/chat_logo.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE100"]
+    },
+    {
+      "_name": "chat_developer",
+      "type": "bitmap",
+      "file": "wynncraft_translator:font/chat_developer.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE101"]
+    },
+    {
+      "_name": "chat_translator",
+      "type": "bitmap",
+      "file": "wynncraft_translator:font/chat_translator.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": ["\uE102"]
+    },
+    {
+      "_name": "chat_supporter",
+      "type": "bitmap",
+      "file": "wynncraft_translator:font/chat_supporter.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": ["\uE103"]
+    },
+    {
+      "_name": "chat_moderator",
+      "type": "bitmap",
+      "file": "wynncraft_translator:font/chat_moderator.png",
+      "ascent": 13,
+      "height": 18,
+      "chars": ["\uE104"]
+    }
+  ]
+}
